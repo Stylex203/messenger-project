@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.MessengerClient.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#1E4D6B</item>
+        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+        <item name="postSplashScreenTheme">@style/Theme.MessengerClient</item>
+    </style>
+
+    <style name="Theme.MessengerClient" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>
